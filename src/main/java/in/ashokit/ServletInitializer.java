@@ -8,8 +8,6 @@ public class ServletInitializer extends SpringBootServletInitializer {
 	@Override
 	protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {
 		return application.sources(SbRestAppApplication.class);
-		int i = 10;
-		int b = 20;
 	}
 
 }
